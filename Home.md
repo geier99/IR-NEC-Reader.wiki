@@ -12,3 +12,4 @@ Links:
 * [General information about IR remote controls](http://www.sbprojects.com/knowledge/ir/index.php)
 * [NEC protocol description](http://www.sbprojects.com/knowledge/ir/nec.php)
 * [Applikationsnote: AN #157 - Implementation of IR NEC protocol mit BASECOM](http://www.mcselec.com/index.php?option=com_content&task=view&id=223&Itemid=57) 
+* [Terminal for windows](https://sites.google.com/site/terminalbpp/)

@@ -4,6 +4,8 @@ The hardware which is used by this software:
 http://www.elektronik-keller.de/index.php/projekte/avr-atmega/ir-nec-analyzer
 
 This is a little tool for reading out the NEC-IR code from remote controls and sent it to RS232.
+The UART settings are:
+ 19200-8-N-1
 
 Links:
 * [Project page ](http://www.elektronik-keller.de/index.php/projekte/avr-atmega/ir-nec-analyzer)
